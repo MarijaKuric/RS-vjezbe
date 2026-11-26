@@ -5,4 +5,12 @@ Predviđanje trajanja:
 Usporedba redoslijeda:
 Odgovori stižu redoslijedom 2, 3, 1 jer kamere imaju različita vremena obrade. Funkcija asyncio.gather() vraća rezultate redoslijedom kojim su korutine navedene tj 1, 2, 3.
 
-2.
+2.zadatak
+3.zadatak
+Ako sve četiri kamere prekorače dopušteno vrijeme čekanja od jedne sekunde, svi će zahtjevi završiti istekom vremena (TimeoutError).
+Neće biti uspješnih očitanja pa neće biti moguće izračunati prosječnu brzinu.đ
+4.zadatak
+Procjena ukupnog trajanja:
+- Ograničenje 3: približno 3 sekunde.
+- Ograničenje 4: približno 2 sekunde.
+Povećanjem broja istodobnih zahtjeva smanjuje se ukupno vrijeme obrade.
