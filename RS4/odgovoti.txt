@@ -1,0 +1,8 @@
+1.zadatak
+Predviđanje trajanja:
+- Sekvencijalno:  6 sekundi
+- Konkurentno: 3 sekunde(jer se ceka najsporiji)
+Usporedba redoslijeda:
+Odgovori stižu redoslijedom 2, 3, 1 jer kamere imaju različita vremena obrade. Funkcija asyncio.gather() vraća rezultate redoslijedom kojim su korutine navedene tj 1, 2, 3.
+
+2.
